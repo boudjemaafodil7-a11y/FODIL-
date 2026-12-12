@@ -1,5 +1,5 @@
 // غيّر الرقم إلى رقم واتساب المؤسسة دون + أو مسافات.
-const WHATSAPP_NUMBER="213XXXXXXXXX";
+const WHATSAPP_NUMBER="213775202615";
 document.getElementById('year').textContent=new Date().getFullYear();
 const menu=document.getElementById('menu'),nav=document.getElementById('nav');menu.addEventListener('click',()=>nav.classList.toggle('open'));
 document.getElementById('wa').href='https://wa.me/'+WHATSAPP_NUMBER;
